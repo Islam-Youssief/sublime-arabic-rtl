@@ -1,0 +1,29 @@
+{
+	// Show a file joined and right to left as soon as it contains
+	// right-to-left letters. Files without any are left alone.
+	"rtl_auto_render": true,
+
+	// Right Ctrl + Right Shift, pressed and let go, turns the view on or off.
+	// Windows only.
+	"rtl_toggle_right_ctrl_shift": true,
+
+	// Put right-to-left lines at the right-hand edge.
+	"rtl_align_right": true,
+
+	// What one undo takes back: "character" or "word".
+	"rtl_undo_by": "character",
+
+	// Font for views showing right-to-left text; other files keep your own.
+	// It must contain joined Arabic letters: "Tahoma", "Arial",
+	// "Sakkal Majalla", or "Courier New" for a monospaced one.
+	// "" keeps your normal font.
+	"rtl_font_face": "Tahoma",
+
+	// Sublime's default DirectWrite mode draws Arabic letters one place to the
+	// right of the caret (seen in build 4200). GDI mode does not.
+	// [] keeps your normal options.
+	"rtl_font_options": ["gdi"],
+
+	// Files larger than this, in characters, are never rendered.
+	"rtl_max_file_size": 1048576
+}

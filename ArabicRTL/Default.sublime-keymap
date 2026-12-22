@@ -1,0 +1,19 @@
+[
+	// Right Ctrl + Right Shift, the toggle, is in rtl_hotkey.py: a keymap cannot
+	// bind modifier keys alone. For another key as well, bind "rtl_toggle".
+
+	// Unsaved tabs only: offer the real text as the file name.
+	{ "keys": ["ctrl+s"], "command": "rtl_save_unsaved",
+		"context": [{ "key": "setting.rtl_names_tab" }] },
+	{ "keys": ["ctrl+shift+s"], "command": "rtl_save_unsaved",
+		"context": [{ "key": "setting.rtl_names_tab" }] },
+
+	// Only while a file is shown right to left. Sublime disables its own redo
+	// there, because the history it keeps is that of the rendering.
+	{ "keys": ["ctrl+z"], "command": "rtl_history", "args": { "forward": false },
+		"context": [{ "key": "setting.rtl_inplace" }] },
+	{ "keys": ["ctrl+y"], "command": "rtl_history", "args": { "forward": true },
+		"context": [{ "key": "setting.rtl_inplace" }] },
+	{ "keys": ["ctrl+shift+z"], "command": "rtl_history", "args": { "forward": true },
+		"context": [{ "key": "setting.rtl_inplace" }] }
+]
